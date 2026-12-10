@@ -25,7 +25,7 @@
   <h1>What people are saying about elections in South Sudan</h1>
   <div class="hero-copy">
     <div class="election-context">
-      <p>National elections are the planned endpoint of South Sudan's post-civil-war transition. Repeatedly delayed, they are currently scheduled for 22 December 2026 and would be the country's first national elections since independence in 2011.</p>
+      <p>National elections are the planned endpoint of South Sudan's post-civil-war transition. Previously scheduled for 22 December 2026, they have been postponed to 11 February 2027 and would be the country's first national elections since independence in 2011.</p>
     </div>
     <p class="lede">Against this background, seven waves of the Perceptions of Peace Survey show respondents expressing both hope and fear about elections, alongside expectations of election-related violence.</p>
   </div>
