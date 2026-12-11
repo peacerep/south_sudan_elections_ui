@@ -32,7 +32,7 @@
 </section>
 
 <section class="home-highlights" aria-label="Key findings from the most recent survey wave">
-  <p class="highlights-label">Wave 7 · Feb–Sep 2026</p>
+  <p class="highlights-label">Wave 7 · Feb–Sep 2026 · Surveyed locations only; not a national estimate.</p>
   <div class="highlights-grid">
     <a class="highlight-card" href="#feelings">
       <strong>74%</strong>
@@ -51,6 +51,7 @@
       <span>feel personally prepared to vote</span>
     </a>
   </div>
+  <p class="highlights-action"><a class="primary-link" href="#places">Explore by place <span aria-hidden="true">↓</span></a></p>
 </section>
 
 <div class="story-layout">
@@ -131,10 +132,10 @@
     <section id="places" class="story-chapter places-chapter" tabindex="-1" aria-labelledby="places-title">
       <p class="chapter-number">Finding 6</p>
       <h2 id="places-title">Where do views differ?</h2>
-      <p class="chapter-finding">The overall picture is not the same in every surveyed location. Explore hope, perceived violence risk and national readiness in the most recent survey wave.</p>
+      <p class="chapter-finding">Choose a question and survey round to compare responses across surveyed locations.</p>
       <p>Only surveyed locations are shown. Differences may reflect who was interviewed, the survey setting and local circumstances; they do not show that location caused an opinion or provide estimates for unsurveyed areas.</p>
       <StoryMap />
-      <aside class="map-story-caution"><strong>Read small samples cautiously:</strong> no minimum sample-size threshold is applied to these three non-party questions. The valid response count is shown for every location; percentages based on few responses are less stable.</aside>
+      <aside class="map-story-caution"><strong>Read small samples cautiously:</strong> check the valid response count for each result shown. Percentages based on few responses are less stable.</aside>
     </section>
 
   </div>
