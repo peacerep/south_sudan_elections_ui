@@ -6,9 +6,21 @@
     <meta name="description" content="What respondents in surveyed parts of South Sudan say about elections." />
     <link rel="icon" type="image/jpeg" href="/peacerep-icon.jpg" />
     <title>South Sudan Elections: What People Think</title>
+    <script type="module" src="/src/analytics.js"></script>
   </head>
   <body>
     <div id="app"></div>
+    <div class="analytics-controls">
+      <section id="analytics-preferences" aria-labelledby="analytics-heading" hidden>
+        <h2 id="analytics-heading">Optional analytics</h2>
+        <p>With your permission, we use Google Analytics cookies to count visits and understand which countries and websites visitors come from. The dashboard works without them.</p>
+        <div class="analytics-actions">
+          <button type="button" id="analytics-accept">Allow analytics</button>
+          <button type="button" id="analytics-decline">Decline analytics</button>
+        </div>
+      </section>
+      <button type="button" id="analytics-settings" aria-controls="analytics-preferences" aria-expanded="false" hidden>Analytics settings</button>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

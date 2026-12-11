@@ -19,6 +19,12 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; line-height: 1.55; }
+.analytics-controls { position: fixed; right: 1rem; bottom: 1rem; z-index: 110; width: min(26rem, calc(100% - 2rem)); pointer-events: none; text-align: right; font-size: .875rem; }
+.analytics-controls section { pointer-events: auto; margin-bottom: .5rem; padding: 1rem; border: 1px solid var(--muted); border-radius: .5rem; background: var(--paper); text-align: left; }
+.analytics-controls h2 { margin: 0; font-size: 1rem; }
+.analytics-controls p { margin: .5rem 0 1rem; }
+.analytics-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.analytics-controls button { pointer-events: auto; padding: .45rem .75rem; border: 1px solid var(--muted); border-radius: .25rem; background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; }
 a { color: inherit; text-underline-offset: .2em; }
 .site-header { position: sticky; top: 0; z-index: 100; min-height: 72px; padding: 12px clamp(18px, 5vw, 72px); display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 5px solid var(--blue); background: #000; color: white; }
 .brand { display: flex; align-items: center; gap: 18px; color: white; text-decoration: none; }
